@@ -19,7 +19,9 @@ const imageMap = new Map([
 
 const skipHeroHeadings = new Set([
   "AI 개발자를 지휘하는 힘",
+  "AI를 지휘하는 힘",
   "고등학생을 위한 바이브코딩",
+  "비개발자를 위한 바이브코딩",
   "AI와 함께 웹앱을 기획하고, 만들고, 검증하는 법",
 ]);
 
@@ -240,7 +242,7 @@ const html = `<!doctype html>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>AI 개발자를 지휘하는 힘 | 고등학생을 위한 바이브코딩</title>
+    <title>AI를 지휘하는 힘 | 비개발자를 위한 바이브코딩</title>
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
@@ -248,7 +250,7 @@ const html = `<!doctype html>
 
     <header class="book-hero" id="top">
       <nav class="topbar" aria-label="상단 메뉴">
-        <a class="brand" href="#top">고등학생을 위한 바이브코딩</a>
+        <a class="brand" href="#top">비개발자를 위한 바이브코딩</a>
         <div class="top-actions" aria-label="읽기 설정">
           <button type="button" data-font="down" aria-label="글자 작게">A-</button>
           <button type="button" data-font="up" aria-label="글자 크게">A+</button>
@@ -259,8 +261,8 @@ const html = `<!doctype html>
       <div class="hero-grid">
         <div class="hero-copy">
           <p class="eyebrow">반응형 웹 도서</p>
-          <h1>AI 개발자를 지휘하는 힘</h1>
-          <p class="lead">코드를 전부 외우는 책이 아니라, AI와 함께 웹앱을 기획하고 만들고 검증하는 법을 배우는 고등학생용 개발 문해력 도서.</p>
+          <h1>AI를 지휘하는 힘</h1>
+          <p class="lead">코드를 전부 외우는 책이 아니라, AI와 함께 웹앱을 기획하고 만들고 검증하는 법을 배우는 비개발자용 개발 문해력 도서.</p>
           <div class="hero-meta" aria-label="책의 핵심 흐름">
             <span>기획</span>
             <span>구조 이해</span>
